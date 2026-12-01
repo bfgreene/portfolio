@@ -91,7 +91,7 @@ export const projects: ProjectData[] = [
   },
   {
     slug: "mitski",
-    title: "Mitski : I'll Change for You",
+    title: "Mitski: I'll Change for You",
     role: "Prop Master / Set Dresser",
     year: "2025",
     color: "hsl(260, 30%, 60%)",
