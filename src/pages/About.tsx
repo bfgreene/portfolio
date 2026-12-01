@@ -2,6 +2,8 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 const cvEntries = [
+  { year: "2026", title: "Big Wigs", role: "Production Designer", type: "Short Film" },
+  { year: "2026", title: "Old Spice X TikTok", role: "Set Dresser", type: "Commercial" },
   { year: "2026", title: "Liberty Mutual x Pinterest", role: "Art Director", type: "Commercial" },
   { year: "2026", title: "Frozen Heir", role: "Art Director", type: "Streaming Series" },
   { year: "2025", title: "Mitski", role: "Prop Master / Set Dresser", type: "Music Video" },
@@ -18,7 +20,7 @@ const cvEntries = [
   { year: "2024", title: "Greg's Going to Rehab", role: "Leadman", type: "Feature Film" },
   { year: "2024", title: "The Red Troth", role: "Set Decorator", type: "Short Film" },
   { year: "2024", title: "The Errand", role: "Set Dresser", type: "Short Film" },
-  { year: "2024", title: "The Little Man", role: "Set Dresser", type: "Short Film" },
+  { year: "2024", title: "The Little Man", role: "Set Decorator", type: "Short Film" },
   { year: "2024", title: "CognAItive", role: "Set Dresser / Graphics", type: "Feature Film" },
 ];
 
@@ -39,13 +41,13 @@ const About = () => {
           <div className="flex flex-col md:flex-row gap-6 items-stretch">
             <div className="max-w-2xl space-y-4 text-sm leading-relaxed">
               <p>
-                Production Designer and Art Director for film, music videos, streaming series, and commercials.
+                Production Designer and Art Director available for film, music video, streaming, and commercial work.
                 Responsibilites from concept sketches to ideation, research, sourcing, budgeting, logistics, building, painting,
                 aging, decorating, dressing, props, graphics, and food styling.
               </p>
               <p>
                 With a background in the tech, culinary, and fine art worlds, I will bring a creative and analytical perspective to your project.
-                Particularly interested in period pieces and heavy stylization. Will travel.
+                Particularly interested in period pieces and heavy stylization, will travel.
               </p>
               <p>
                 <ul className="space-y-1 text-sm mt-6 mb-20" style={{ listStyleType: "none" }}>
