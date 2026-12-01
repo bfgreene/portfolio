@@ -3,10 +3,10 @@ import Footer from "@/components/Footer";
 
 const cvEntries = [
   { year: "2026", title: "Big Wigs", role: "Production Designer", type: "Short Film" },
-  { year: "2026", title: "Old Spice X TikTok", role: "Set Dresser", type: "Commercial" },
+  { year: "2026", title: "Old Spice x TikTok", role: "Set Dresser", type: "Commercial" },
   { year: "2026", title: "Liberty Mutual x Pinterest", role: "Art Director", type: "Commercial" },
   { year: "2026", title: "Frozen Heir", role: "Art Director", type: "Streaming Series" },
-  { year: "2025", title: "Mitski", role: "Prop Master / Set Dresser", type: "Music Video" },
+  { year: "2025", title: "Mitski: I'll Change for You", role: "Prop Master / Set Dresser", type: "Music Video" },
   { year: "2025", title: "Cocomelon: The Melon Patch", role: "Art Director", type: "Web Series" },
   { year: "2025", title: "Of Lambs and Wolves", role: "Art Director", type: "Short Film" },
   { year: "2025", title: "Thank You for Coming", role: "Production Designer", type: "Short Film" },
