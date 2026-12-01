@@ -142,4 +142,29 @@ export const projects: ProjectData[] = [
     director: "Tommy Savas",
     productionDesigner: "Cheyenne Peerson",
   },
+  {
+    slug: "bigwigs",
+    title: "Big Wigs",
+    role: "Production Designer",
+    year: "2026",
+    color: "hsl(20, 50%, 55%)",
+    image: "/assets/cognaitive/cognaitive1.jpg",
+    photos: [
+      "/assets/cognaitive/cognaitive1.jpg",
+      "/assets/cognaitive/cognaitive2.jpg",
+      "/assets/cognaitive/cognaitive3.jpg",
+      "/assets/cognaitive/cognaitive4.jpg",
+      "/assets/cognaitive/cognaitive5.jpg",
+      "/assets/cognaitive/cognaitive6.jpg",
+      "/assets/cognaitive/cognaitive7.jpg",
+    ],
+    shortDescription:
+      "Independent Comedy Short",
+    longDescription: [
+      "Absurd Buddy Comedy.",
+      "",
+      "Payphone on the beach!",
+    ],
+    director: "Dylan Rosser",
+  },
 ];
